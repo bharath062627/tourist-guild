@@ -1,0 +1,210 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-size: 16px;
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  line-height: 1.8em;
+  color: #666;
+}
+.pimg1 {
+  background-image: url("3.webp");
+  min-height: 80%;
+}
+.pimg2 {
+  background-image: url("4.jpg");
+  min-height: 80%;
+}
+.pimg3 {
+  background-image: url("5.jpg");
+  min-height: 80%;
+}
+.pimg4 {
+    background-image: url("6.jpg");
+    min-height: 80%;
+  }
+  .pimg5 {
+    background-image: url("7.jpg");
+    min-height: 80%;
+  }
+  .pimg6 {
+    background-image: url("6b.jpg");
+    min-height: 80%;
+  }
+  .pimg7 {
+    background-image: url("9.jpg");
+    min-height: 80%;
+  }
+  .pimg8 {
+    background-image: url("10.avif");
+    min-height: 80%;
+  }
+  .pimg9 {
+    background-image: url("11.jpg");
+    min-height: 80%;
+  }
+  .pimg10 {
+    background-image: url("12.jpg");
+    min-height: 80%;
+  }
+  .pimg11 {
+    background-image: url("13.jpg");
+    min-height: 80%;
+  }
+  .pimg12 {
+    background-image: url("14.jpg");
+    min-height: 80%;
+  }
+  .pimg13 {
+    background-image: url("15.jpg");
+    min-height: 80%;
+  }
+  .pimg14 {
+    background-image: url("16.jpg");
+    min-height: 80%;
+  }
+  .pimg15 {
+    background-image: url("17.jpg");
+    min-height: 80%;
+  }
+  .pimg16 {
+    background-image: url("18.jpg");
+    min-height: 80%;
+  }
+  .pimg17 {
+    background-image: url("19.jpg");
+    min-height: 80%;
+  }
+  .pimg18 {
+    background-image: url("20.jpg");
+    min-height: 80%;
+  }
+  .pimg19 {
+    background-image: url("21.jpg");
+    min-height: 80%;
+  }
+  .pimg20 {
+    background-image: url("22a.webp");
+    min-height: 80%;
+  }
+  .pimg21 {
+    background-image: url("23.jpg");
+    min-height: 80%;
+  }
+  .pimg22 {
+    background-image: url("24b.jpg");
+    min-height: 80%;
+  }
+  .pimg23 {
+    background-image: url("25a.jpg");
+    min-height: 80%;
+  }
+  .pimg24 {
+    background-image: url("26a.webp");
+    min-height: 80%;
+  }
+  .pimg25 {
+    background-image: url("27.jpg");
+    min-height: 80%;
+  }
+  .pimg26 {
+    background-image: url("tumkur\ 4.jpg");
+    min-height: 80%;
+  }
+  .pimg27 {
+    background-image: url("29.jpg");
+    min-height: 80%;
+  }
+  .pimg28 {
+    background-image: url("30.jpg");
+    min-height: 80%;
+  }
+  .pimg29 {
+    background-image: url("31.jpg");
+    min-height: 80%;
+  }
+  .pimg30 {
+    background-image: url("32.jpg");
+    min-height: 80%;
+  }
+  
+.pimg1,
+.pimg2,
+.pimg3,
+.pimg4,
+.pimg5,
+.pimg6,
+.pimg7,
+.pimg8,
+.pimg9,
+.pimg10,
+.pimg11,
+.pimg12,
+.pimg13,
+.pimg14,
+.pimg15,
+.pimg16,
+.pimg17,
+.pimg18,
+.pimg19,
+.pimg20,
+.pimg21,
+.pimg22,
+.pimg23,
+.pimg24,
+.pimg25,
+.pimg26,
+.pimg27,
+.pimg28,
+.pimg29,
+.pimg30 {
+  position: relative;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.ptext {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  text-align: center;
+  color: black;
+  font-size: 27px;
+  letter-spacing: 8px;
+  text-transform: uppercase;
+}
+.textBg {
+  background: #313534;
+  color: #060606;
+  padding: 20px;
+}
+
+.section {
+  padding: 50px 80px;
+  text-align: center;
+}
+.section-dark {
+  background-color: #f4f4f4;
+  color: #666;
+}
+.section-dark {
+  background-color: #282e34;
+  color: #ddd;
+}
+
+.navigation a {
+  text-decoration: none;
+  color: #060606;
+  padding: 6px 15px;
+  border-radius: 20px;
+  margin: 0 10px;
+  font-weight: 600;
+}
+
+.navigation a:hover {
+  background: #666;
+  color: aliceblue;
+}
